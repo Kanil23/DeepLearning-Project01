@@ -1,6 +1,6 @@
 # Handwritten Digit Classification (PyTorch CNN)
 
-This project implements a Convolutional Neural Network (CNN) using PyTorch for classifying handwritten digits from the **MNIST dataset**. The model is designed for robust inference on individual images after a short training run.
+This project implements a Convolutional Neural Network (CNN) using PyTorch for classifying handwritten digits from the MNIST dataset. The model is designed for robust inference on individual images after a short training run.
 
 ## Project Structure
 
